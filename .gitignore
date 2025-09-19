@@ -1,0 +1,8 @@
+# Build files
+[Ou]ut/
+[Bb]uild/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
